@@ -1,0 +1,24 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (PENTING: Agar password DB tidak bocor jika pakai .env)
+.env
+.env.test
+
+# Operating System files (Mac & Windows garbage)
+.DS_Store
+Thumbs.db
+
+# IDE / Text Editor settings
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
